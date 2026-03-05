@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Tamer Thabet 👋
 
-<!--
-**tamerthabet/tamerthabet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity professional focused on Penetration Testing and SOC Operations.
 
-Here are some ideas to get you started:
+## 🔥 Current Focus
+- Penetration Testing
+- SOC Monitoring
+- Threat Detection
+- Intrusion Detection Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Main Project
+
+### Access Tracing
+A cybersecurity monitoring framework that correlates network IDS alerts with host authentication logs.
+
+Technologies:
+- Snort IDS
+- PowerShell
+- PHP
+- MySQL
+- Windows Event Logs
+
+## 🛠 Tools
+
+Security
+- Kali Linux
+- Nmap
+- Metasploit
+- Wireshark
+
+Development
+- Python
+- PowerShell
+- PHP
+- MySQL
+
+---
+Creator of Access Tracing
