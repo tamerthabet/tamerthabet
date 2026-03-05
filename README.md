@@ -1,14 +1,14 @@
-# Hi, I'm Tamer Thabet 👋
+# Hi, I'm Tamer Thabet 
 
 Cybersecurity professional focused on Penetration Testing and SOC Operations.
 
-## 🔥 Current Focus
+##  Current Focus
 - Penetration Testing
 - SOC Monitoring
 - Threat Detection
 - Intrusion Detection Systems
 
-## 🚀 Main Project
+##  Main Project
 
 ### Access Tracing
 A cybersecurity monitoring framework that correlates network IDS alerts with host authentication logs.
@@ -20,7 +20,7 @@ Technologies:
 - MySQL
 - Windows Event Logs
 
-## 🛠 Tools
+##  Tools
 
 Security
 - Kali Linux
